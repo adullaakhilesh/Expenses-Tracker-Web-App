@@ -1,3 +1,8 @@
+mysql-data/
+*.db
+*.log
+.env
+__pycache__/
 HELP.md
 target/
 !.mvn/wrapper/maven-wrapper.jar
